@@ -1,0 +1,17 @@
+# Chọn model và ngưỡng trên val (không dùng test)
+
+val: 61 ảnh 10 loài · ood_val: 101 ảnh loài ngoài danh mục
+
+run | arch | best_epoch | val_acc | val_fence_acc | ood_auroc | params_M
+mnv3_zooaug | mobilenet_v3_large | 13 | 0.9672 | 0.9672 | 0.9461 | 4.21
+mnv3_noaug | mobilenet_v3_large | 5 | 0.9508 | 0.9344 | 0.924 | 4.21
+r18_zooaug | resnet18 | 11 | 0.918 | 0.9016 | 0.8526 | 11.18
+
+Luật chọn model: val_acc → val_fence_acc → ood_auroc. Chọn: mnv3_zooaug
+
+Luật chọn ngưỡng: t nhỏ nhất có precision_the ≥ 0.9 trên val ∪ ood_val.
+Ngưỡng chọn: t = 0.67  (đạt)
+Tại ngưỡng này trên val: cards=55, precision_the=0.9091, coverage=0.8197, in_wrong_card=0, in_rejected=11, ood_accepted=5, ood_reject=0.9505
+
+Tiêu chí "app dùng được" (ghi TRƯỚC khi đo test): trên test ∪ ood_test,
+precision_the ≥ 0.90 (≤ 1 thẻ sai trong 10 thẻ) và coverage_dung ≥ 0.75 (≥ 3/4 ảnh trong danh mục nhận thẻ đúng).

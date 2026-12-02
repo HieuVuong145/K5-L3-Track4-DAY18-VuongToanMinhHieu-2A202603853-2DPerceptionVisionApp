@@ -1,0 +1,28 @@
+Giữ 405 ảnh trong danh mục, 133 ảnh OOD; loại 102 ảnh.
+Cặp ảnh gần trùng: 1
+  data_raw/gau_truc/gau_truc_025_23ea57b5.jpg  ~  data_raw/gau_truc/gau_truc_026_4b9b1231.jpg  (hamming 4)
+
+label                 train       val      test   ood_val  ood_test
+bao                      28         6         6         0         0
+gau_truc                 26         5         6         0         0
+ha_ma                    30         7         6         0         0
+ho                       34         7         7         0         0
+huou_cao_co              27         6         6         0         0
+khi                      26         6         5         0         0
+ngua_van                 27         6         6         0         0
+ood_bao_san               0         0         0         9         4
+ood_ca_sau                0         0         0         8         6
+ood_chuot_tui             0         0         0         8         6
+ood_da_dieu               0         0         0        12         2
+ood_gau_nau               0         0         0        13         0
+ood_gau_truc_do           0         0         0        10         4
+ood_hong_hac              0         0         0        12         2
+ood_khi_dot               0         0         0        14         0
+ood_lac_da                0         0         0         8         1
+ood_soi                   0         0         0         7         7
+su_tu                    30         6         6         0         0
+te_giac                  28         6         5         0         0
+voi                      29         6         6         0         0
+TOTAL                   285        61        59       101        32
+Số nhóm nguồn mỗi split: {'train': 57, 'val': 31, 'test': 43, 'ood_val': 30, 'ood_test': 23}
+Kiểm rò rỉ: không nhóm nguồn nào xuất hiện ở hơn một split.

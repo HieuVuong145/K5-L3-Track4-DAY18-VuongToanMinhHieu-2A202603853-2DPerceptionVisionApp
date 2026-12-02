@@ -1,0 +1,103 @@
+filepath,class_slug,code,reason
+data_raw/bao/bao_014_34710800.jpg,bao,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/bao/bao_017_091379f9.jpg,bao,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/bao/bao_027_5917df7c.jpg,bao,toi_mo,"Quá tối hoặc quá mờ, người cũng không nhận ra"
+data_raw/bao/bao_029_a509190e.jpg,bao,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/bao/bao_030_141d25a8.jpg,bao,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/bao/bao_032_36c07ddf.jpg,bao,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/bao/bao_040_9fd8895d.jpg,bao,sai_loai,Sai loài hoặc không chắc loài
+data_raw/bao/bao_041_5737613b.jpg,bao,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/bao/bao_042_762519dd.jpg,bao,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/bao/bao_045_4e0109af.jpg,bao,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/gau_truc/gau_truc_007_2cc49858.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/gau_truc/gau_truc_012_b425992d.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/gau_truc/gau_truc_014_3022b0a2.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/gau_truc/gau_truc_017_04fac37c.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/gau_truc/gau_truc_022_ed3f76f4.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/gau_truc/gau_truc_024_17129bde.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/gau_truc/gau_truc_029_bfd12913.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/gau_truc/gau_truc_030_d422e9de.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/gau_truc/gau_truc_032_015a33c3.jpg,gau_truc,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/gau_truc/gau_truc_033_b144923e.jpg,gau_truc,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/gau_truc/gau_truc_038_1fa9d565.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/gau_truc/gau_truc_039_1d945724.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/gau_truc/gau_truc_050_47f7e35e.jpg,gau_truc,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/ha_ma/ha_ma_002_1d1d5cc0.jpg,ha_ma,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/ha_ma/ha_ma_026_464a06ed.jpg,ha_ma,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/ha_ma/ha_ma_034_0fd3f34d.jpg,ha_ma,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/ha_ma/ha_ma_038_9255ab31.jpg,ha_ma,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/ha_ma/ha_ma_039_b2d35227.jpg,ha_ma,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/ha_ma/ha_ma_041_47569e04.jpg,ha_ma,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/ha_ma/ha_ma_042_4636e9d6.jpg,ha_ma,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/ho/ho_010_d460d293.jpg,ho,mot_phan,"Chỉ thấy một bộ phận nhỏ, không đủ để nhận ra loài"
+data_raw/ho/ho_016_512c45cb.jpg,ho,mot_phan,"Chỉ thấy một bộ phận nhỏ, không đủ để nhận ra loài"
+data_raw/huou_cao_co/huou_cao_co_007_0ec5549c.jpg,huou_cao_co,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/huou_cao_co/huou_cao_co_011_3c700c8f.jpg,huou_cao_co,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/huou_cao_co/huou_cao_co_020_f8d41ca7.jpg,huou_cao_co,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/huou_cao_co/huou_cao_co_023_ba2154de.jpg,huou_cao_co,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/huou_cao_co/huou_cao_co_026_88b91920.jpg,huou_cao_co,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/huou_cao_co/huou_cao_co_031_171d9d63.jpg,huou_cao_co,rieng_tu,Có mặt người nhận diện được
+data_raw/huou_cao_co/huou_cao_co_038_18625f53.jpg,huou_cao_co,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/huou_cao_co/huou_cao_co_039_7972ccb1.jpg,huou_cao_co,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/huou_cao_co/huou_cao_co_045_637a2dce.jpg,huou_cao_co,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/huou_cao_co/huou_cao_co_047_3ce3bbb6.jpg,huou_cao_co,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/huou_cao_co/huou_cao_co_049_5d41120b.jpg,huou_cao_co,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/khi/khi_001_ae653e1d.jpg,khi,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/khi/khi_002_5751129e.jpg,khi,sai_loai,Sai loài hoặc không chắc loài
+data_raw/khi/khi_003_cbbc06c8.jpg,khi,sai_loai,Sai loài hoặc không chắc loài
+data_raw/khi/khi_004_f0108878.jpg,khi,sai_loai,Sai loài hoặc không chắc loài
+data_raw/khi/khi_005_a0d2ebe9.jpg,khi,sai_loai,Sai loài hoặc không chắc loài
+data_raw/khi/khi_006_3bbed1f6.jpg,khi,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/khi/khi_013_98910158.jpg,khi,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/khi/khi_022_7bb63134.jpg,khi,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/khi/khi_025_3174b022.jpg,khi,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/khi/khi_027_a9809a5a.jpg,khi,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/khi/khi_032_2dfe4e89.jpg,khi,khong_phai_anh_song,"Không phải ảnh con vật sống (phân, xương, mẫu nhồi, ảnh ghép)"
+data_raw/khi/khi_037_7c011a27.jpg,khi,toi_mo,"Quá tối hoặc quá mờ, người cũng không nhận ra"
+data_raw/khi/khi_042_3e177a17.jpg,khi,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/ngua_van/ngua_van_005_97366b61.jpg,ngua_van,khong_phai_anh_song,"Không phải ảnh con vật sống (phân, xương, mẫu nhồi, ảnh ghép)"
+data_raw/ngua_van/ngua_van_010_9b80a8be.jpg,ngua_van,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/ngua_van/ngua_van_011_7fc08867.jpg,ngua_van,sai_loai,Sai loài hoặc không chắc loài
+data_raw/ngua_van/ngua_van_015_010b6970.jpg,ngua_van,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/ngua_van/ngua_van_030_c3e4a06b.jpg,ngua_van,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/ngua_van/ngua_van_036_b0f2fa89.jpg,ngua_van,lich_su,"Ảnh lịch sử của phân loài đã tuyệt chủng (quagga), dễ gây nhầm nhãn"
+data_raw/ngua_van/ngua_van_037_9443becb.jpg,ngua_van,lich_su,"Ảnh lịch sử của phân loài đã tuyệt chủng (quagga), dễ gây nhầm nhãn"
+data_raw/ngua_van/ngua_van_038_9f83be3e.jpg,ngua_van,khong_phai_anh_song,"Không phải ảnh con vật sống (phân, xương, mẫu nhồi, ảnh ghép)"
+data_raw/ngua_van/ngua_van_039_81a2dfa6.jpg,ngua_van,khong_phai_anh_song,"Không phải ảnh con vật sống (phân, xương, mẫu nhồi, ảnh ghép)"
+data_raw/ngua_van/ngua_van_044_66c896c0.jpg,ngua_van,mot_phan,"Chỉ thấy một bộ phận nhỏ, không đủ để nhận ra loài"
+data_raw/ngua_van/ngua_van_049_9c7eb624.jpg,ngua_van,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/su_tu/su_tu_004_2d8c3fcd.jpg,su_tu,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/su_tu/su_tu_005_2b0abbbd.jpg,su_tu,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/su_tu/su_tu_007_f6382ec9.jpg,su_tu,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/su_tu/su_tu_027_e2555926.jpg,su_tu,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/su_tu/su_tu_043_683debf9.jpg,su_tu,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/su_tu/su_tu_044_16dbeccd.jpg,su_tu,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/su_tu/su_tu_049_5efc1626.jpg,su_tu,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/su_tu/su_tu_050_8dffd68b.jpg,su_tu,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/te_giac/te_giac_004_f7db5dc2.jpg,te_giac,rieng_tu,Có mặt người nhận diện được
+data_raw/te_giac/te_giac_014_ab90335d.jpg,te_giac,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/te_giac/te_giac_015_5e768d9d.jpg,te_giac,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/te_giac/te_giac_017_99df9ea9.jpg,te_giac,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/te_giac/te_giac_020_b9033cfa.jpg,te_giac,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/te_giac/te_giac_022_7a705186.jpg,te_giac,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/te_giac/te_giac_025_a797c288.jpg,te_giac,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/te_giac/te_giac_028_fdde6730.jpg,te_giac,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/te_giac/te_giac_039_6b1d13ac.jpg,te_giac,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/te_giac/te_giac_040_74cd7c44.jpg,te_giac,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/te_giac/te_giac_042_5f79af3e.jpg,te_giac,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/voi/voi_010_b1557be1.jpg,voi,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/voi/voi_023_500caad0.jpg,voi,mot_phan,"Chỉ thấy một bộ phận nhỏ, không đủ để nhận ra loài"
+data_raw/voi/voi_032_95ae446d.jpg,voi,trung,Ảnh chụp liên tiếp gần như trùng với ảnh khác cùng tác giả
+data_raw/voi/voi_033_23b005f5.jpg,voi,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/voi/voi_034_72858642.jpg,voi,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw/voi/voi_039_a931a7ed.jpg,voi,rieng_tu,Có mặt người nhận diện được
+data_raw/voi/voi_040_1ddf95c0.jpg,voi,rieng_tu,Có mặt người nhận diện được
+data_raw/voi/voi_047_a8ff1707.jpg,voi,rieng_tu,Có mặt người nhận diện được
+data_raw/voi/voi_048_b5fe72af.jpg,voi,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw_ood/ood_bao_san/ood_bao_san_005_22590daa.jpg,ood_bao_san,khong_thay,Không thấy rõ con vật (chuồng trống / quá nhỏ / bị che gần hết)
+data_raw_ood/ood_gau_nau/ood_gau_nau_002_a01fd25b.jpg,ood_gau_nau,khong_phai_anh_song,"Không phải ảnh con vật sống (phân, xương, mẫu nhồi, ảnh ghép)"
+data_raw_ood/ood_lac_da/ood_lac_da_002_12ec5e1a.jpg,ood_lac_da,rieng_tu,Có mặt người nhận diện được
+data_raw_ood/ood_lac_da/ood_lac_da_004_3831c56e.jpg,ood_lac_da,mot_phan,"Chỉ thấy một bộ phận nhỏ, không đủ để nhận ra loài"
+data_raw_ood/ood_lac_da/ood_lac_da_005_13e81a35.jpg,ood_lac_da,mot_phan,"Chỉ thấy một bộ phận nhỏ, không đủ để nhận ra loài"
+data_raw_ood/ood_lac_da/ood_lac_da_009_6177b29b.jpg,ood_lac_da,mot_phan,"Chỉ thấy một bộ phận nhỏ, không đủ để nhận ra loài"
+data_raw_ood/ood_lac_da/ood_lac_da_010_8a7dcc85.jpg,ood_lac_da,mot_phan,"Chỉ thấy một bộ phận nhỏ, không đủ để nhận ra loài"

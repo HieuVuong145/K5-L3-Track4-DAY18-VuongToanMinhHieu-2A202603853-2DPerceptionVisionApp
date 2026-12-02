@@ -1,0 +1,26 @@
+{
+  "arch": "resnet18",
+  "epochs": 20,
+  "batch": 32,
+  "lr_head": 0.001,
+  "lr_backbone": 0.0002,
+  "wd": 0.0001,
+  "label_smoothing": 0.1,
+  "no_zoo_aug": false,
+  "seed": 18,
+  "workers": 2,
+  "name": "r18_zooaug",
+  "classes": [
+    "bao",
+    "gau_truc",
+    "ha_ma",
+    "ho",
+    "huou_cao_co",
+    "khi",
+    "ngua_van",
+    "su_tu",
+    "te_giac",
+    "voi"
+  ],
+  "device": "mps"
+}

@@ -6,3 +6,7 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+# Ảnh thô chưa lọc (tải lại bằng src/download_raw_data.py); chỉ commit dataset/ đã lọc
+data_raw/
+data_raw_ood/
+.gradio/

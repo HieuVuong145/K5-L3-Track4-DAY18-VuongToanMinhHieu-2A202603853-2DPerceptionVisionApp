@@ -1,0 +1,61 @@
+# Đo test một lần · model mnv3_zooaug (mobilenet_v3_large, epoch 13) · ngưỡng t = 0.67
+# Model và ngưỡng chốt trên val trước khi chạy file này (docs/model-selection.txt).
+
+test (10 loài): 59 ảnh từ 43 nhóm nguồn
+ood_test (loài ngoài danh mục): 32 ảnh từ 23 nhóm nguồn
+
+## Chất lượng phân loại (không ngưỡng)
+top1_accuracy = 0.9661  (57/59)
+macro_f1      = 0.9630
+
+## Quyết định của app ở ngưỡng t = 0.67
+the_tra_ra          = 53  (trên 59 ảnh test + 32 ảnh ood_test)
+precision_the       = 0.8868  (47/53 thẻ đúng loài; ảnh OOD nhận thẻ tính là sai)
+coverage_dung       = 0.7966  (47/59 ảnh trong danh mục nhận thẻ đúng)
+selective_accuracy  = 1.0000  (độ đúng trên ảnh trong danh mục được nhận)
+the_sai_loai        = 0
+tu_choi_oan         = 10  (top-1 đúng nhưng conf < t)
+tu_choi_dung_luc    = 2  (top-1 sai và đã bị từ chối)
+ood_reject_rate     = 0.8125  (26/32 ảnh OOD bị từ chối)
+
+## OOD bị nhận thẻ theo loài (bị nhận / tổng)
+ood_bao_san: 4/4
+ood_ca_sau: 0/6
+ood_chuot_tui: 1/6
+ood_da_dieu: 0/2
+ood_gau_truc_do: 0/4
+ood_hong_hac: 0/2
+ood_lac_da: 0/1
+ood_soi: 1/7
+
+## Báo cáo từng lớp (top-1, không ngưỡng)
+              precision    recall  f1-score   support
+
+         bao      1.000     1.000     1.000         6
+    gau_truc      1.000     1.000     1.000         6
+       ha_ma      1.000     1.000     1.000         6
+          ho      1.000     1.000     1.000         7
+ huou_cao_co      1.000     1.000     1.000         6
+         khi      0.833     1.000     0.909         5
+    ngua_van      1.000     1.000     1.000         6
+       su_tu      1.000     0.833     0.909         6
+     te_giac      1.000     0.800     0.889         5
+         voi      0.857     1.000     0.923         6
+
+    accuracy                          0.966        59
+   macro avg      0.969     0.963     0.963        59
+weighted avg      0.971     0.966     0.966        59
+
+## Confusion matrix (hàng = nhãn, cột = dự đoán), thứ tự: bao, gau_truc, ha_ma, ho, huou_cao_co, khi, ngua_van, su_tu, te_giac, voi
+[[6 0 0 0 0 0 0 0 0 0]
+ [0 6 0 0 0 0 0 0 0 0]
+ [0 0 6 0 0 0 0 0 0 0]
+ [0 0 0 7 0 0 0 0 0 0]
+ [0 0 0 0 6 0 0 0 0 0]
+ [0 0 0 0 0 5 0 0 0 0]
+ [0 0 0 0 0 0 6 0 0 0]
+ [0 0 0 0 0 1 0 5 0 0]
+ [0 0 0 0 0 0 0 0 4 1]
+ [0 0 0 0 0 0 0 0 0 6]]
+
+Ảnh lỗi: docs/errors/ (18 ảnh) · Dự đoán từng ảnh: docs/test-predictions.csv
